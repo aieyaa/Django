@@ -1,0 +1,22 @@
+## Installation 
+- pip install django
+
+pip freeze > requirements.txt
+
+- django-admin startproject config . 
+
+## migration 
+- python manage.py migrate
+
+## créer le superuser
+- python manage.py createsuperuser
+email / pwd 
+
+## lancer le serveur
+- python manage.py runserver
+" mode debug donc fusée sinon erreur 404
+
+/admin = les utilisateurs
+
+## creation d'une app
+- 
