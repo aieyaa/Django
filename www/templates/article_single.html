@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+    <p><a href="/">Index</a></p>
+
+        <h1>{{ article.title }}</h1>
+            {% if article.cover %}
+            <p><img src="{{article.cover.url}}" alt="{{article.title}}" class="img-fluid"/></p>
+            {% endif %}
+
+            <div>
+                {{article.content|linebreaks}}
+            </div>
+
+            <p>
+                Category :
+                <a href="{%url 'category-view' article.category.id%}">{{article.category}}</a></p>
+
+{% endblock %}

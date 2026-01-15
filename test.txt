@@ -15,8 +15,50 @@ email / pwd
 ## lancer le serveur
 - python manage.py runserver
 " mode debug donc fusée sinon erreur 404
+--------------------------------------------------------------------------
+
 
 /admin = les utilisateurs
 
 ## creation d'une app
-- 
+- django-admin startapp <www>
+
+##
+config/settings.py
+installapp 
+'www', 
+
+on va travailler dans la vu
+- www/views.py 
+
+configurer l'url
+- config/urls.py -- les routes 
+
+
+##
+config.urls.py
+www/models.py = definition du modele
+www/admin.py = rajouter à l'admin
+migrations
+
+
+## stop server 
+python manage.py makemigrations
+python manage.py migrate
+python manage.py runserver
+
+## models
+une classe = une table dans la bdd 
+- definir les champs
+- definir les options sur les champs  = contraintes
+- foreign key / primary key
+donc faire des migrations 
+manage.py makemigrations
+manage.py migrate
+
+## 
+title, contenu 
+
+Elea
+gaobase
+
